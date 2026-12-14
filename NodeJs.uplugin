@@ -1,7 +1,8 @@
 {
 	"FileVersion": 3,
-	"Version": 3,
-	"VersionName": "2.3.0",
+	"Version": 4,
+	"VersionName": "2.4.0",
+	"EngineVersion": "5.9.0",
 	"FriendlyName": "NodeJs",
 	"Description": "Embed node.js as an unreal plugin.",
 	"Category": "Programming",
